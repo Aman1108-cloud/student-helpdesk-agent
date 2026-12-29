@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.env
+*.log
+helpdesk.db
+~$*.xlsx
+index/
+# Belongs to KTU: download it with get_rulebook.py
+data/rules/*.pdf
+logs/

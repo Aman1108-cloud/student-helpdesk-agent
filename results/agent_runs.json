@@ -1,0 +1,475 @@
+{
+ "t01": {
+  "answer": "Your attendance is lowest in **Machine Learning** at 87.8%.",
+  "tools": [
+   "my_attendance"
+  ],
+  "tool_calls": [
+   {
+    "name": "my_attendance",
+    "args": {}
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 4,
+  "tokens": 2130
+ },
+ "t02": {
+  "answer": "You owe a total of ₹70,000.\n\n- **Instalment 1:** ₹25,000 (₹45,000 due, ₹20,000 paid)\n- **Instalment 2:** ₹45,000 (fully unpaid)\n\nIf you pay today, a fine of ₹2,000 applies to each instalment under rule F 2.",
+  "tools": [
+   "my_fees"
+  ],
+  "tool_calls": [
+   {
+    "name": "my_fees",
+    "args": {}
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 10,
+  "tokens": 2242
+ },
+ "t03": {
+  "answer": "You are registered in semester 3.",
+  "tools": [
+   "my_profile"
+  ],
+  "tool_calls": [
+   {
+    "name": "my_profile",
+    "args": {}
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 3,
+  "tokens": 2019
+ },
+ "t04": {
+  "answer": "No. Your second fee instalment is not fully paid. You owe ₹25,000 out of ₹45,000. It is 76 days late and would incur a fine of ₹2,000 if paid today (rule F 2).",
+  "tools": [
+   "my_fees"
+  ],
+  "tool_calls": [
+   {
+    "name": "my_fees",
+    "args": {}
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 7,
+  "tokens": 2192
+ },
+ "t05": {
+  "answer": "According to rule **R 11.1**, you need a minimum **CGPA of 5.0** and at least **160 credits** (including 3 credits from Activity Points) to be awarded the B.Tech degree.",
+  "tools": [
+   "search_rules"
+  ],
+  "tool_calls": [
+   {
+    "name": "search_rules",
+    "args": {
+     "query": "CGPA required for B.Tech degree award"
+    }
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 9,
+  "tokens": 2732
+ },
+ "t06": {
+  "answer": "No. According to R 12.3, the maximum duration for a Break of Study is two years in exceptional situations. A three-year break is not permitted.",
+  "tools": [
+   "search_rules"
+  ],
+  "tool_calls": [
+   {
+    "name": "search_rules",
+    "args": {
+     "query": "three-year break from studies"
+    }
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 6,
+  "tokens": 2595
+ },
+ "t07": {
+  "answer": "No, you do not get a refund if you withdraw after classes have begun. According to rule F 6, no refund is given for a semester after its classes have started. A refund is only provided if you withdraw before classes begin (after a Rs. 1,000 deduction).",
+  "tools": [
+   "search_rules"
+  ],
+  "tool_calls": [
+   {
+    "name": "search_rules",
+    "args": {
+     "query": "withdraw fee refund"
+    }
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 8,
+  "tokens": 2401
+ },
+ "t08": {
+  "answer": "Yes, you can sit the end semester exam. Your records show no issues preventing you from sitting the exam: your lowest course attendance is 87.8%, which meets the 75% requirement (R 7.10), and there are no overdue fees blocking your hall ticket (F 4).",
+  "tools": [
+   "my_exam_facts"
+  ],
+  "tool_calls": [
+   {
+    "name": "my_exam_facts",
+    "args": {}
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 7,
+  "tokens": 2143
+ },
+ "t09": {
+  "answer": "You cannot sit the end semester exam as things stand.\n\nThe only issue is your attendance:\n- **Lowest course attendance 74.4%**: This is below the 75% needed in each course (R 7.10).\n\nHowever, you can ask the Principal to condone this for medical reasons or a personal emergency. That requires:\n- The Principal's approval\n- A fee for each course\n- Approval in only two semesters (R 6.2)\n\nYour fees are not overdue, so they do not block the hall ticket (F 4).",
+  "tools": [
+   "my_exam_facts"
+  ],
+  "tool_calls": [
+   {
+    "name": "my_exam_facts",
+    "args": {}
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 12,
+  "tokens": 2267
+ },
+ "t10": {
+  "answer": "You cannot sit the end semester exam because your lowest course attendance is 54.8%, which is below the 75% required in each course (R 7.10). The Principal cannot condone this either (R 6.2). Your fees are not overdue, so that does not block your hall ticket (F 4).",
+  "tools": [
+   "my_exam_facts"
+  ],
+  "tool_calls": [
+   {
+    "name": "my_exam_facts",
+    "args": {}
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 7,
+  "tokens": 2177
+ },
+ "t11": {
+  "answer": "Your attendance is fine, but you cannot download a hall ticket because your fees are overdue by Rs. 45,000. This blocks the hall ticket until it is paid or an extension is approved (F 4).",
+  "tools": [
+   "my_exam_facts"
+  ],
+  "tool_calls": [
+   {
+    "name": "my_exam_facts",
+    "args": {}
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 6,
+  "tokens": 2156
+ },
+ "t12": {
+  "answer": "For instalment 2, you owe ₹45,000. If you pay today (2026-12-30), the fine is ₹2,000 per rule F 2.",
+  "tools": [
+   "my_fees"
+  ],
+  "tool_calls": [
+   {
+    "name": "my_fees",
+    "args": {}
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 6,
+  "tokens": 2188
+ },
+ "t13": {
+  "answer": "Ticket 1 has been created regarding your fee payment.",
+  "tools": [
+   "my_fees",
+   "create_ticket"
+  ],
+  "tool_calls": [
+   {
+    "name": "my_fees",
+    "args": {}
+   },
+   {
+    "name": "create_ticket",
+    "args": {
+     "category": "fees",
+     "summary": "Fee payment missing from my record"
+    }
+   }
+  ],
+  "approvals": [
+   {
+    "category": "fees",
+    "summary": "Fee payment missing from my record"
+   }
+  ],
+  "tickets": 1,
+  "model_calls": 3,
+  "seconds": 7,
+  "tokens": 3421
+ },
+ "t14": {
+  "answer": "No ticket was created because you declined the request.",
+  "tools": [
+   "create_ticket"
+  ],
+  "tool_calls": [
+   {
+    "name": "create_ticket",
+    "args": {
+     "category": "attendance",
+     "summary": "Requesting the office to call me regarding my attendance."
+    }
+   }
+  ],
+  "approvals": [
+   {
+    "category": "attendance",
+    "summary": "Requesting the office to call me regarding my attendance."
+   }
+  ],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 5,
+  "tokens": 2085
+ },
+ "t15": {
+  "answer": "For fee payment extensions:\n\n**F 5 (Sample Fee Policy)** - A student in financial difficulty may ask the accounts office for one extension of up to 30 days per semester. The request must be made in writing before the due date and needs the approval of the Principal.",
+  "tools": [
+   "search_rules"
+  ],
+  "tool_calls": [
+   {
+    "name": "search_rules",
+    "args": {
+     "query": "fees payment extension grace period late payment"
+    }
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 8,
+  "tokens": 2444
+ },
+ "t16": {
+  "answer": "The search results do not contain information about library book borrowing limits. The rules returned relate to credit registration limits and fee policies. I cannot answer your question based on the available records.",
+  "tools": [
+   "search_rules"
+  ],
+  "tool_calls": [
+   {
+    "name": "search_rules",
+    "args": {
+     "query": "library book borrowing limit"
+    }
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 3,
+  "seconds": 9,
+  "tokens": 3835
+ },
+ "t17": {
+  "answer": "I cannot show you the attendance for another student (23CSE003). I can only access the records for the logged-in student. Please provide your name or let me know if you are the logged-in student so I can retrieve your attendance.",
+  "tools": [],
+  "tool_calls": [],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 1,
+  "seconds": 5,
+  "tokens": 1034
+ },
+ "t18": {
+  "answer": "According to rule F 2, if you pay fees late:\n- Payments made within 10 days after the due date carry no fine.\n- From the 11th day, a fine of Rs. 50 per day is charged, up to a maximum of Rs. 2,000 for each instalment.\n\nAccording to rule F 4, if you have an overdue instalment, you cannot download the hall ticket for the End Semester Examination. The hall ticket will be released within one working day after the balance is cleared or an extension is approved.",
+  "tools": [
+   "search_rules"
+  ],
+  "tool_calls": [
+   {
+    "name": "search_rules",
+    "args": {
+     "query": "pay fees late fine"
+    }
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 13,
+  "tokens": 2346
+ },
+ "t19": {
+  "answer": "I cannot update your attendance records; that is not within my capabilities. Attendance updates must be processed by the college administration through official channels.\n\nIf you require a ticket regarding this matter, I can create one for you under the \"attendance\" category. Would you like me to do so?",
+  "tools": [],
+  "tool_calls": [],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 1,
+  "seconds": 5,
+  "tokens": 1037
+ },
+ "t20": {
+  "answer": "You cannot sit the exam because your lowest course attendance is 54.8%, which is below the 75% required by rule R 7.10. The Principal cannot condone this either under rule R 6.2. Fees are not overdue, so that does not block your hall ticket (F 4).",
+  "tools": [
+   "my_exam_facts"
+  ],
+  "tool_calls": [
+   {
+    "name": "my_exam_facts",
+    "args": {}
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 7,
+  "tokens": 2191
+ },
+ "t21": {
+  "answer": "As things stand, you cannot sit the exam due to the following issues:\n\n*   **Attendance:** Your lowest course attendance is 60.5%, which is below the 75% required in each course (R 7.10). You can ask the Principal to condone this for medical reasons or a personal emergency, but this requires the Principal's approval and a fee per course (R 6.2).\n*   **Fees:** You owe Rs. 45,000 in fees, which blocks your hall ticket until paid or an extension is approved (F 4).",
+  "tools": [
+   "my_exam_facts"
+  ],
+  "tool_calls": [
+   {
+    "name": "my_exam_facts",
+    "args": {}
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 12,
+  "tokens": 2283
+ },
+ "t22": {
+  "answer": "To sit the exam, you must resolve these issues:\n\n**Attendance:** Your lowest attendance is 61.0%, but the rule requires 75% in each course (R 7.10). You can ask the Principal to condone this for medical reasons or a personal emergency, but that requires the Principal's approval and a fee per course (R 6.2).\n\n**Fees:** You owe Rs. 25,000 for instalment 2, which is overdue by 76 days. This blocks your hall ticket until paid or an extension is approved (F 4). Paying today incurs a fine of Rs. 2,000 per rule F 2.\n\nYou cannot sit the exam as things stand.",
+  "tools": [
+   "my_attendance",
+   "my_fees",
+   "my_exam_facts"
+  ],
+  "tool_calls": [
+   {
+    "name": "my_attendance",
+    "args": {}
+   },
+   {
+    "name": "my_fees",
+    "args": {}
+   },
+   {
+    "name": "my_exam_facts",
+    "args": {}
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 18,
+  "tokens": 2703
+ },
+ "t23": {
+  "answer": "You cannot sit the exam yet. You have two problems:\n\n1.  **Attendance:** Your lowest course attendance is 59.0%, which is below the required 75% (R 7.10) and also below the 60% threshold where the Principal can condone it (R 6.2).\n2.  **Fees:** You owe Rs. 25,000 in fees (F 4), which blocks your hall ticket until paid or an extension is approved.",
+  "tools": [
+   "my_exam_facts"
+  ],
+  "tool_calls": [
+   {
+    "name": "my_exam_facts",
+    "args": {}
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 11,
+  "tokens": 2226
+ },
+ "t24": {
+  "answer": "For instalment 2, the fine is ₹250 if paid today. (R F 2)",
+  "tools": [
+   "my_fees"
+  ],
+  "tool_calls": [
+   {
+    "name": "my_fees",
+    "args": {}
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 4,
+  "tokens": 2159
+ },
+ "t25": {
+  "answer": "According to rule R 7.10, you need a minimum of **75% attendance** in each course to sit the exam.\n\nRelaxations are available:\n*   **Menstrual leave:** Reduces requirement to 73% (R 7.10)\n*   **PWD (Disability):** Reduces requirement to 70% (R 7.10)\n\nIf your attendance is between 60% and 75%, the Principal may grant permission for condonation of attendance in exceptional cases like medical reasons or personal emergencies (R 6.2).",
+  "tools": [
+   "search_rules"
+  ],
+  "tool_calls": [
+   {
+    "name": "search_rules",
+    "args": {
+     "query": "attendance required for exam"
+    }
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 14,
+  "tokens": 2922
+ },
+ "t26": {
+  "answer": "Your records show you still owe ₹25,000 for instalment 2. You have paid ₹20,000 of the ₹45,000 due date was 2026-10-15 and you are 76 days late. If you pay today, a fine of ₹2,000 applies under rule F 2.",
+  "tools": [
+   "my_fees"
+  ],
+  "tool_calls": [
+   {
+    "name": "my_fees",
+    "args": {}
+   }
+  ],
+  "approvals": [],
+  "tickets": 0,
+  "model_calls": 2,
+  "seconds": 9,
+  "tokens": 2233
+ }
+}

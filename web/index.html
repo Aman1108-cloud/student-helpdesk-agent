@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Helpdesk</title>
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="bar">
+    <strong>Student Helpdesk</strong>
+    <span id="who" hidden></span>
+    <button id="restart" class="quiet" type="button" hidden>Change student</button>
+  </header>
+
+  <main id="choose">
+    <h1>Whose record should the helpdesk open?</h1>
+    <p>This is a demo with made-up students. Choosing one stands in for logging in.</p>
+    <ul id="students" class="students"></ul>
+    <p id="choose-error" class="error" role="alert" hidden></p>
+  </main>
+
+  <main id="chat" hidden>
+    <div id="messages" class="messages" role="log" aria-live="polite"></div>
+    <div id="starters" class="starters"></div>
+    <form id="form" class="composer">
+      <label for="question" class="sr">Your question</label>
+      <textarea id="question" rows="1" maxlength="500" placeholder="Ask about exams, attendance or fees" required></textarea>
+      <button type="submit">Ask</button>
+    </form>
+    <p class="note">Answers can be wrong. Open the cited rule, and check with the college office before you act on one.</p>
+  </main>
+
+  <dialog id="rule" aria-labelledby="rule-title">
+    <form method="dialog"><button class="quiet">Close</button></form>
+    <h2 id="rule-title"></h2>
+    <p id="rule-source" class="source"></p>
+    <div id="rule-text"></div>
+  </dialog>
+
+  <script src="/static/app.js" type="module"></script>
+</body>
+</html>
